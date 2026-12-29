@@ -1,3 +1,5 @@
+![Luiz Henrique Matos – Software Developer · Backend Systems · Applied AI · Product Engineering](assets/luiz-matos-emerald-banner.png)
+
 # Luiz Henrique Matos
 
 **Software developer · Backend engineering & applied AI · Product development**
