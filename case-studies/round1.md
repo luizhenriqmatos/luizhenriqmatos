@@ -30,3 +30,7 @@ Passing automated checks do not establish field accuracy, universal device compa
 My involvement includes stakeholder discovery, product direction, prioritization, workflow testing and release decisions. AI-assisted development supports implementation and verification. I am strengthening the engineering fundamentals behind these decisions so I can explain, reproduce and maintain the system.
 
 The next goals are a reproducible field validation protocol, clearer evidence of reliability under realistic conditions, and a measured comparison with the manual workflow.
+
+## Follow-up engineering improvements (candidate)
+
+A separate reviewed candidate improves audio-processing stage feedback and safe cancellation, detects inconsistent paginated reads and exports the complete local human-review CSV. The [PR #11](https://github.com/luizhenriqmatos/ScoutingHouse/pull/11) and [passing CI](https://github.com/luizhenriqmatos/ScoutingHouse/actions/runs/52592673152) are evidence of development and automated verification, not deployment to production or full field validation.
