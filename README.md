@@ -17,7 +17,7 @@ A product in active development for football technical teams. I work with stakeh
 - Audio-assisted scouting (beta): local transcription, review and separate report generation; long recordings and mobile field validation remain in progress.
 - React, TypeScript, Supabase/PostgreSQL and Vercel.
 
-**Evidence:** [release source](https://github.com/luizhenriqmatos/ScoutingHouse/tree/7f6c939e7ef777f7a3c1129d821b555e2e7fca42) · [CI checks](https://github.com/luizhenriqmatos/ScoutingHouse/actions/runs/52575199647) · [live product](https://round1scout.vercel.app/)
+**Evidence:** [engineering case study](case-studies/round1.md) · [release source](https://github.com/luizhenriqmatos/ScoutingHouse/tree/7f6c939e7ef777f7a3c1129d821b555e2e7fca42) · [CI checks](https://github.com/luizhenriqmatos/ScoutingHouse/actions/runs/52575199647) · [live product](https://round1scout.vercel.app/)
 
 ### [PayGate — Payment processing prototype](https://github.com/luizhenriqmatos/PayGate)
 
