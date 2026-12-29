@@ -34,7 +34,7 @@ A backend engineering study centered on distributed payment workflows, idempoten
 
 I value projects that can be understood, tested and maintained, including when developed with AI assistance.
 
-[LinkedIn](https://www.linkedin.com/in/luiz-henrique-matos-794504284/) · [Round1](https://round1scout.vercel.app/)
+[Portfolio (EN)](https://luizmatos.vercel.app/) · [Portfólio (PT-BR)](https://luizmatos.vercel.app/pt/) · [LinkedIn](https://www.linkedin.com/in/luiz-henrique-matos-794504284/) · [Round1](https://round1scout.vercel.app/)
 
 ---
 
