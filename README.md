@@ -23,7 +23,7 @@ A product in active development for football technical teams. I work with stakeh
 
 A backend engineering study centered on distributed payment workflows, idempotency, resilience and observability with Java and Spring Boot.
 
-**Status:** design documentation available; source publication and reproducible test evidence pending. No real payment processing or production reliability claims.
+**Evidence:** [engineering case study](case-studies/paygate.md) · [source](https://github.com/luizhenriqmatos/PayGate) · [passing CI](https://github.com/luizhenriqmatos/PayGate/actions/runs/52591163163) (106 unit tests, 21 integration tests and 13 E2E checks). Simulated payments only; no production reliability claims.
 
 ## Engineering focus
 
